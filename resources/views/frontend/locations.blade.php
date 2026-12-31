@@ -5,6 +5,7 @@
 @endpush
 
 @section('content')
+    @include('frontend.partials.pilgrim-guide-links')
     <div class="wrapper" style="background: #fff0f0">
         <section class="loc-page-header">
             <div class="container">

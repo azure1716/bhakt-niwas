@@ -8,7 +8,7 @@
  * Update this file when you add new pages.
  *
  * Env vars used:
- *   SEO_PHONE       - Primary booking helpline (e.g. +919523016487)
+ *   SEO_PHONE       - Primary booking helpline (e.g. +917065196137)
  *   SEO_EMAIL       - Primary contact email
  *   GSC_VERIFICATION - Google Search Console HTML tag verification token
  *   GA4_ID          - Google Analytics 4 measurement ID
@@ -22,7 +22,7 @@ return [
     |--------------------------------------------------------------------------
     */
     'site_name'       => 'Shri Gajanan Maharaj Sansthan',
-    'phone'           => env('SEO_PHONE', '[CLIENT TO CONFIRM: canonical booking phone number]'),
+    'phone'           => env('SEO_PHONE', '7065196137'),
     'email'           => env('SEO_EMAIL', '[CLIENT TO CONFIRM: canonical contact email]'),
     'gsc_token'       => env('GSC_VERIFICATION', ''),
     'ga4_id'          => env('GA4_ID', ''),

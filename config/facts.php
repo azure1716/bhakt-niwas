@@ -9,7 +9,7 @@
  */
 
 return [
-    'phone'                => env('SEO_PHONE', '9031525548'),
+    'phone'                => env('SEO_PHONE', '7065196137'),
     'email'                => env('SEO_EMAIL', 'bhaktnivasujjainbookingmahakal@gmail.com'),
 
     // All facts below are unconfirmed by client (set to null)

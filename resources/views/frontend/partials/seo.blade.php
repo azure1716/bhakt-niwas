@@ -18,6 +18,10 @@
 {{-- ===================== META BASICS ===================== --}}
 <meta name="description" content="{{ $seo_description ?? config('seo.pages.home.description') }}" />
 
+@if (!empty($seo_keywords))
+<meta name="keywords" content="{{ implode(', ', $seo_keywords) }}" />
+@endif
+
 {{-- Meta keywords intentionally omitted: Google ignores this tag.
      Keywords are tracked in config/seo.php comments and keyword-master.csv. --}}
 

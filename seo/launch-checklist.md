@@ -7,7 +7,7 @@
   - `APP_URL=https://www.shegaondharamshala.in`
   - `APP_ENV=production`
   - `APP_DEBUG=false`
-  - `SEO_PHONE=9031525548`
+  - `SEO_PHONE=7065196137`
   - `SEO_EMAIL=bhaktnivasujjainbookingmahakal@gmail.com`
   - `GSC_VERIFICATION=live_gsc_token`
   - `GA4_ID=live_ga4_id`

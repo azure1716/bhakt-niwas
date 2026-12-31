@@ -5,7 +5,7 @@ Claim and verify separate profiles for each legitimate Sansthan accommodation lo
 1. **Shri Gajanan Maharaj Sansthan Shegaon Bhakta Niwas**
    - Primary Category: Pilgrim Monastery / Dharamshala / Lodging
    - Secondary Categories: Temple, Religious Organization, Non-Profit Organization
-   - NAP: Shri Gajanan Maharaj Sansthan Shegaon Bhakta Niwas, Near Main Temple Gate, Shegaon, Maharashtra 444203. Phone: +91 90315 25548
+   - NAP: Shri Gajanan Maharaj Sansthan Shegaon Bhakta Niwas, Near Main Temple Gate, Shegaon, Maharashtra 444203. Phone: +91 70651 96137
 2. **Shri Gajanan Maharaj Sansthan Shegaon Anand Vihar**
    - Address: Near Anand Sagar, Shegaon, Maharashtra 444203
 3. **Shri Gajanan Maharaj Sansthan Shegaon Visawa**

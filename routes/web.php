@@ -87,6 +87,17 @@ Route::get('/omkareshwar-bhakta-niwas', [FrontendController::class, 'locationDet
     ->defaults('slug', 'omkareshwar-bhakta-niwas')
     ->name('location.omkareshwar-bhakta-niwas');
 
+Route::get('/pilgrim-stay-guides/{city}', function (string $city) {
+    abort_unless(in_array($city, ['kolhapur', 'ujjain'], true), 404);
+    $guide = config('pilgrim_guides')[$city];
+    return view('frontend.pilgrim-guide', [
+        'guide' => $guide,
+        'seo_title' => $guide['title'],
+        'seo_description' => $guide['description'],
+        'seo_keywords' => $guide['keywords'],
+    ]);
+})->name('pilgrim-guide');
+
 // =============================================================================
 // 301 REDIRECTS - OLD URLs TO NEW CLEAN URLs
 // Keep these FOREVER to preserve any external links and Google indexing.
@@ -161,6 +172,9 @@ Route::get('/sitemap.xml', function () {
         ['url' => $baseUrl . '/faq',                       'priority' => '0.7', 'updated' => now()],
     ];
 
+    foreach (['kolhapur', 'ujjain'] as $city) {
+        $staticPages[] = ['url' => $baseUrl . '/pilgrim-stay-guides/' . $city, 'priority' => '0.6', 'updated' => now()];
+    }
     return response()->view('sitemap', compact('staticPages', 'blogs', 'baseUrl'))
         ->header('Content-Type', 'application/xml');
 })->name('sitemap');

@@ -486,6 +486,9 @@ class FrontendController extends Controller
 
         $seoTitle       = $locationSeo['title']       ?? ($location['name'] . ' | Shri Gajanan Maharaj Sansthan');
         $seoDescription = $locationSeo['description'] ?? $location['description'];
+        if (in_array($slug, ['trimbakeshwar-bhakta-niwas', 'omkareshwar-bhakta-niwas'], true)) {
+            $seoDescription = config('pilgrim_guides')[str_replace('-bhakta-niwas', '', $slug)]['description'];
+        }
         $seoH1          = $locationSeo['h1']          ?? $location['name'];
         $seoOgImage     = !empty($locationSeo['og_image'])
             ? asset($locationSeo['og_image'])
@@ -519,6 +522,10 @@ class FrontendController extends Controller
             ['name' => 'Locations', 'url' => route('locations')],
             ['name' => $location['short_name'] ?? $location['name'], 'url' => url()->current()],
         ];
+
+        if (in_array($slug, ['trimbakeshwar-bhakta-niwas', 'omkareshwar-bhakta-niwas'], true)) {
+            $seo['seo_keywords'] = config('pilgrim_guides')[str_replace('-bhakta-niwas', '', $slug)]['keywords'];
+        }
 
         return view('frontend.location-detail', array_merge($seo, compact(
             'location', 'relatedBlogs', 'faqs', 'breadcrumbs'

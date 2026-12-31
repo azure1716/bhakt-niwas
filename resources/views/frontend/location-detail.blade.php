@@ -519,4 +519,7 @@
         </div>
     </div>
 
+    @if (in_array($location['slug'], ['trimbakeshwar-bhakta-niwas', 'omkareshwar-bhakta-niwas'], true))
+        @include('frontend.partials.pilgrim-guide', ['guide' => config('pilgrim_guides')[str_replace('-bhakta-niwas', '', $location['slug'])]])
+    @endif
 @endsection

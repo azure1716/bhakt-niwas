@@ -3,7 +3,7 @@
 if (!function_exists('seo_phone')) {
     function seo_phone(): string
     {
-        return (string) config('seo.phone', '9031525548');
+        return (string) config('seo.phone', '7065196137');
     }
 }
 
